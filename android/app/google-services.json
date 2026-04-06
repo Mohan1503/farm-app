@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "2281742129",
+    "project_id": "farmtech-6efe5",
+    "storage_bucket": "farmtech-6efe5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2281742129:android:37441724ebc608a0291a10",
+        "android_client_info": {
+          "package_name": "com.example.farm_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIVm6CjVaLF1F_I28dSmrqNWIaQhOSlYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
